@@ -42,7 +42,7 @@ Três arquivos apenas:
 
 ## Repositório GitHub
 
-Repositório: `https://github.com/robsonjauru/certidoes-negativas`
+Repositório: `https://github.com/Robsonhub/certidoes-negativas`
 
 ### Sincronização automática
 
@@ -61,7 +61,7 @@ O script:
 gh auth login
 
 # Criar repositório (já executado — apenas referência):
-gh repo create certidoes-negativas --public --source=. --push
+"C:\Program Files\GitHub CLI\gh.exe" repo create certidoes-negativas --public --source=. --push
 ```
 
 ### Quando o Claude Code fizer alterações
