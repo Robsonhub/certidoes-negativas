@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Certidões Negativas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Certidões Negativas</h1>
+    <p>Acesso rápido aos portais de emissão — Federal, Estadual e Municipal</p>
+  </header>
+
+  <main>
+    <div class="cards-container">
+
+      <!-- FEDERAL -->
+      <div class="card federal">
+        <div class="card-icon">🏛️</div>
+        <span class="card-badge">Federal</span>
+        <h2>Receita Federal</h2>
+        <p>Certidão Negativa de Débitos (CND) junto à Receita Federal e Procuradoria-Geral da Fazenda Nacional.</p>
+        <div class="btn-group">
+          <button class="btn" onclick="abrirUrl('https://servicos.receitafederal.gov.br/servico/certidoes/')">
+            Emitir Certidão (CPF / CNPJ)
+          </button>
+          <button class="btn btn-outline" onclick="abrirUrl('https://www.gov.br/receitafederal/pt-br/servicos/certidoes/emitir-certidao')">
+            Portal Gov.br — Receita Federal
+          </button>
+        </div>
+      </div>
+
+      <!-- ESTADUAL -->
+      <div class="card estadual">
+        <div class="card-icon">🏢</div>
+        <span class="card-badge">Estadual — MT</span>
+        <h2>SEFAZ Mato Grosso</h2>
+        <p>Certidão Negativa de Débitos Estaduais emitida pela Secretaria de Estado de Fazenda de Mato Grosso.</p>
+        <div class="btn-group">
+          <button class="btn" onclick="abrirUrl('https://www.sefaz.mt.gov.br/cnd/certidao/servlet/ServletRotdAberto?origem=60')">
+            Emitir CND — SEFAZ-MT
+          </button>
+          <button class="btn btn-outline" onclick="abrirUrl('https://www.pge.mt.gov.br/emitir-certid%C3%A3o-negativa-de-d%C3%A9bitos')">
+            Emitir CND — PGE-MT
+          </button>
+        </div>
+      </div>
+
+      <!-- FGTS -->
+      <div class="card fgts">
+        <div class="card-icon">💼</div>
+        <span class="card-badge">FGTS</span>
+        <h2>Certificado de Regularidade do FGTS</h2>
+        <p>CRF emitido pela Caixa Econômica Federal. Comprova regularidade dos depósitos do FGTS dos colaboradores.</p>
+        <div class="btn-group">
+          <button class="btn" onclick="abrirUrl('https://consulta-crf.caixa.gov.br/')">
+            Emitir CRF — FGTS
+          </button>
+          <button class="btn btn-outline" onclick="abrirUrl('https://www.fgts.gov.br/Paginas/empregador/certificado-de-regularidade-do-fgts-crf.aspx')">
+            Saiba Mais — FGTS
+          </button>
+        </div>
+      </div>
+
+      <!-- MUNICIPAL -->
+      <div class="card municipal">
+        <div class="card-icon">🏙️</div>
+        <span class="card-badge">Municipal — Nova Lacerda/MT</span>
+        <h2>Prefeitura de Nova Lacerda</h2>
+        <p>Certidão Negativa de Débitos Municipais. Contato direto com a prefeitura para emissão presencial.</p>
+        <div class="btn-group">
+          <button class="btn" onclick="avisoMunicipal()">
+            Informações de Contato
+          </button>
+          <button class="btn btn-outline" onclick="abrirUrl('https://www.novalacerda.mt.gov.br')">
+            Portal da Prefeitura
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>Clique nos botões para ser direcionado aos portais oficiais. As páginas serão abertas em nova aba.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
