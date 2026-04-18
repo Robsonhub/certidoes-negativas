@@ -4,145 +4,206 @@
   box-sizing: border-box;
 }
 
+:root {
+  --yellow:      #f5c518;
+  --yellow-mid:  #d4a017;
+  --yellow-deep: #a07800;
+  --black:       #000000;
+  --black-soft:  #111111;
+  --black-card:  #1a1a1a;
+  --black-alt:   #141414;
+  --white:       #ffffff;
+  --text-light:  #e0e0e0;
+  --text-muted:  #888888;
+}
+
 body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  background: #f0f2f5;
+  background: var(--black-soft);
+  color: var(--text-light);
   min-height: 100vh;
   display: flex;
   flex-direction: column;
 }
 
+/* ── HEADER ── */
 header {
-  background: linear-gradient(135deg, #1a237e, #283593);
-  color: white;
+  background: var(--black);
+  border-bottom: 3px solid var(--yellow);
   padding: 2rem 1rem;
   text-align: center;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
 }
 
 header h1 {
   font-size: 2rem;
-  font-weight: 700;
-  letter-spacing: 1px;
+  font-weight: 800;
+  color: var(--yellow);
+  letter-spacing: 3px;
+  text-transform: uppercase;
 }
 
 header p {
   margin-top: 0.5rem;
-  font-size: 1rem;
-  opacity: 0.85;
+  font-size: 0.9rem;
+  color: var(--text-muted);
 }
 
+/* ── MAIN ── */
 main {
   flex: 1;
-  display: flex;
-  justify-content: center;
-  align-items: flex-start;
-  padding: 2.5rem 1rem;
-}
-
-.cards-container {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1.5rem;
-  justify-content: center;
-  max-width: 1100px;
+  padding: 2.5rem 1.5rem;
+  max-width: 1300px;
+  margin: 0 auto;
   width: 100%;
 }
 
+/* ── TÍTULOS DE SEÇÃO ── */
+.section-label {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.section-label span {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: var(--yellow);
+  white-space: nowrap;
+}
+
+.section-label::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, var(--yellow-deep), transparent);
+}
+
+.section-divider {
+  margin: 2.5rem 0;
+}
+
+/* ── GRID DE CARDS ── */
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+/* ── CARD BASE ── */
 .card {
-  background: white;
-  border-radius: 16px;
-  padding: 2rem 1.5rem;
-  width: 320px;
-  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+  background: var(--black-card);
+  border-radius: 14px;
+  padding: 1.75rem 1.4rem;
+  width: 270px;
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
-  border-top: 5px solid var(--card-color);
+  box-shadow: 0 3px 14px rgba(0,0,0,0.5);
+  border-top: 4px solid var(--card-color);
 }
 
 .card:hover {
   transform: translateY(-6px);
-  box-shadow: 0 12px 28px rgba(0,0,0,0.15);
+  box-shadow: 0 10px 28px rgba(0,0,0,0.6), 0 0 0 1px var(--card-color);
+}
+
+/* ── CARD "OUTRAS" ── */
+.card.outras {
+  background: var(--black-alt);
+  border-top: none;
+  border-left: 4px solid var(--card-color);
+  border-radius: 0 14px 14px 0;
+  width: 240px;
 }
 
 .card-icon {
-  font-size: 3rem;
-  margin-bottom: 1rem;
+  font-size: 2.4rem;
+  margin-bottom: 0.7rem;
 }
 
 .card-badge {
   display: inline-block;
   background: var(--card-color);
-  color: white;
-  font-size: 0.75rem;
-  font-weight: 600;
-  padding: 0.25rem 0.75rem;
+  color: var(--black);
+  font-size: 0.68rem;
+  font-weight: 800;
+  padding: 0.2rem 0.7rem;
   border-radius: 999px;
-  margin-bottom: 0.75rem;
+  margin-bottom: 0.6rem;
   text-transform: uppercase;
   letter-spacing: 0.5px;
 }
 
+.card.outras .card-badge {
+  background: transparent;
+  border: 1.5px solid var(--card-color);
+  color: var(--card-color);
+}
+
 .card h2 {
-  font-size: 1.25rem;
-  color: #1a1a2e;
-  margin-bottom: 0.5rem;
+  font-size: 1rem;
+  color: var(--white);
+  margin-bottom: 0.45rem;
+  line-height: 1.3;
 }
 
 .card p {
-  font-size: 0.9rem;
-  color: #666;
-  line-height: 1.5;
-  margin-bottom: 1.5rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+  margin-bottom: 1.25rem;
   flex: 1;
 }
 
+/* ── BOTÕES ── */
 .btn-group {
   display: flex;
   flex-direction: column;
-  gap: 0.6rem;
+  gap: 0.5rem;
   width: 100%;
 }
 
 .btn {
-  display: block;
   width: 100%;
-  padding: 0.75rem 1rem;
+  padding: 0.6rem 0.9rem;
   border: none;
-  border-radius: 10px;
-  font-size: 0.95rem;
-  font-weight: 600;
+  border-radius: 8px;
+  font-size: 0.82rem;
+  font-weight: 700;
   cursor: pointer;
   background: var(--card-color);
-  color: white;
-  transition: background 0.2s ease, transform 0.1s ease;
-  text-decoration: none;
+  color: var(--black);
+  transition: filter 0.15s, transform 0.1s;
   text-align: center;
+  letter-spacing: 0.2px;
 }
 
 .btn:hover {
-  filter: brightness(0.88);
+  filter: brightness(1.18);
   transform: scale(1.02);
 }
 
 .btn-outline {
   background: transparent;
-  border: 2px solid var(--card-color);
+  border: 1.5px solid var(--card-color);
   color: var(--card-color);
 }
 
 .btn-outline:hover {
   background: var(--card-color);
-  color: white;
+  color: var(--black);
 }
 
 .btn-disabled {
-  background: #ccc;
+  background: #2a2a2a;
+  color: #555;
   cursor: not-allowed;
-  color: #888;
+  border: 1.5px solid #333;
 }
 
 .btn-disabled:hover {
@@ -150,22 +211,32 @@ main {
   transform: none;
 }
 
-/* Cores por esfera */
-.federal  { --card-color: #1565c0; }
-.estadual { --card-color: #2e7d32; }
-.municipal{ --card-color: #e65100; }
-.fgts     { --card-color: #6a1b9a; }
+/* ── CORES — PRINCIPAIS (espectro amarelo quente) ── */
+.federal   { --card-color: #f5c518; }
+.estadual  { --card-color: #e0a710; }
+.fgts      { --card-color: #c68b09; }
+.municipal { --card-color: #9a6f04; }
 
+/* ── CORES — OUTRAS (amarelo degradê para dourado escuro) ── */
+.cndt           { --card-color: #f5c518; }
+.trt            { --card-color: #e8b510; }
+.trf1           { --card-color: #cfa010; }
+.tjmt-falencia  { --card-color: #b88a0e; }
+.tjmt-protestos { --card-color: #a07800; }
+
+/* ── FOOTER ── */
 footer {
   text-align: center;
   padding: 1rem;
-  font-size: 0.8rem;
-  color: #999;
-  background: white;
-  border-top: 1px solid #eee;
+  font-size: 0.77rem;
+  color: var(--text-muted);
+  background: var(--black);
+  border-top: 1px solid #1f1f1f;
 }
 
-@media (max-width: 700px) {
-  header h1 { font-size: 1.4rem; }
-  .card { width: 100%; }
+/* ── RESPONSIVO ── */
+@media (max-width: 640px) {
+  header h1 { font-size: 1.3rem; }
+  .card, .card.outras { width: 100%; border-radius: 14px; border-left: none; border-top: 4px solid var(--card-color); }
+  .cards-container { justify-content: center; }
 }

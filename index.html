@@ -10,10 +10,13 @@
 
   <header>
     <h1>Certidões Negativas</h1>
-    <p>Acesso rápido aos portais de emissão — Federal, Estadual e Municipal</p>
+    <p>Acesso rápido aos portais oficiais — Federal · Estadual · Municipal · Trabalhista · Judicial</p>
   </header>
 
   <main>
+
+    <!-- ════════════════ PRINCIPAIS ════════════════ -->
+    <div class="section-label"><span>Certidões Principais</span></div>
     <div class="cards-container">
 
       <!-- FEDERAL -->
@@ -24,10 +27,10 @@
         <p>Certidão Negativa de Débitos (CND) junto à Receita Federal e Procuradoria-Geral da Fazenda Nacional.</p>
         <div class="btn-group">
           <button class="btn" onclick="abrirUrl('https://servicos.receitafederal.gov.br/servico/certidoes/')">
-            Emitir Certidão (CPF / CNPJ)
+            Emitir CND (CPF / CNPJ)
           </button>
           <button class="btn btn-outline" onclick="abrirUrl('https://www.gov.br/receitafederal/pt-br/servicos/certidoes/emitir-certidao')">
-            Portal Gov.br — Receita Federal
+            Portal Gov.br
           </button>
         </div>
       </div>
@@ -37,7 +40,7 @@
         <div class="card-icon">🏢</div>
         <span class="card-badge">Estadual — MT</span>
         <h2>SEFAZ Mato Grosso</h2>
-        <p>Certidão Negativa de Débitos Estaduais emitida pela Secretaria de Estado de Fazenda de Mato Grosso.</p>
+        <p>Certidão Negativa de Débitos Estaduais emitida pela Secretaria de Fazenda e pela PGE de Mato Grosso.</p>
         <div class="btn-group">
           <button class="btn" onclick="abrirUrl('https://www.sefaz.mt.gov.br/cnd/certidao/servlet/ServletRotdAberto?origem=60')">
             Emitir CND — SEFAZ-MT
@@ -59,7 +62,7 @@
             Emitir CRF — FGTS
           </button>
           <button class="btn btn-outline" onclick="abrirUrl('https://www.fgts.gov.br/Paginas/empregador/certificado-de-regularidade-do-fgts-crf.aspx')">
-            Saiba Mais — FGTS
+            Saiba Mais
           </button>
         </div>
       </div>
@@ -76,6 +79,85 @@
           </button>
           <button class="btn btn-outline" onclick="abrirUrl('https://www.novalacerda.mt.gov.br')">
             Portal da Prefeitura
+          </button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ════════════════ OUTRAS ════════════════ -->
+    <div class="section-divider">
+      <div class="section-label"><span>Outras Certidões</span></div>
+    </div>
+    <div class="cards-container">
+
+      <!-- CNDT -->
+      <div class="card outras cndt">
+        <div class="card-icon">⚖️</div>
+        <span class="card-badge">Trabalhista — Nacional</span>
+        <h2>CNDT — TST</h2>
+        <p>Certidão Negativa de Débitos Trabalhistas. Validade de 180 dias. Exigida em licitações e contratos públicos.</p>
+        <div class="btn-group">
+          <button class="btn btn-outline" onclick="abrirUrl('https://cndt-certidao.tst.jus.br/gerarCertidao.faces')">
+            Emitir CNDT — TST
+          </button>
+        </div>
+      </div>
+
+      <!-- TRT-MT -->
+      <div class="card outras trt">
+        <div class="card-icon">🔨</div>
+        <span class="card-badge">Trabalhista — MT</span>
+        <h2>TRT 23ª Região</h2>
+        <p>Certidão de Ações Trabalhistas da Justiça do Trabalho de Mato Grosso. Cobre todos os processos em andamento.</p>
+        <div class="btn-group">
+          <button class="btn btn-outline" onclick="abrirUrl('https://pje.trt23.jus.br/certidoes/trabalhista/emissao')">
+            Emitir Certidão — TRT-MT
+          </button>
+          <button class="btn btn-outline" onclick="abrirUrl('https://portal.trt23.jus.br/portal/certid%C3%B5es')">
+            Portal TRT 23ª
+          </button>
+        </div>
+      </div>
+
+      <!-- TRF-1 -->
+      <div class="card outras trf1">
+        <div class="card-icon">🏦</div>
+        <span class="card-badge">Justiça Federal</span>
+        <h2>TRF-1 — SJMT</h2>
+        <p>Certidão de ações cíveis e criminais na Justiça Federal — Seção Judiciária de Mato Grosso (1ª Região).</p>
+        <div class="btn-group">
+          <button class="btn btn-outline" onclick="abrirUrl('https://sistemas.trf1.jus.br/certidao/')">
+            Emitir Certidão — TRF-1
+          </button>
+          <button class="btn btn-outline" onclick="abrirUrl('https://www.trf1.jus.br/sjmt/servicos/certidao-online')">
+            SJMT — Certidão Online
+          </button>
+        </div>
+      </div>
+
+      <!-- TJMT — Falência -->
+      <div class="card outras tjmt-falencia">
+        <div class="card-icon">📋</div>
+        <span class="card-badge">Estadual — TJMT</span>
+        <h2>Falência e Recuperação Judicial</h2>
+        <p>Certidão emitida pelo TJMT comprovando ausência de processos de falência ou recuperação judicial.</p>
+        <div class="btn-group">
+          <button class="btn btn-outline" onclick="abrirUrl('https://sec.tjmt.jus.br/')">
+            Emitir — TJMT SEC
+          </button>
+        </div>
+      </div>
+
+      <!-- TJMT — Protestos -->
+      <div class="card outras tjmt-protestos">
+        <div class="card-icon">📌</div>
+        <span class="card-badge">Estadual — TJMT</span>
+        <h2>Certidão de Protestos</h2>
+        <p>Certidão comprovando ausência de protestos em cartório no estado de Mato Grosso.</p>
+        <div class="btn-group">
+          <button class="btn btn-outline" onclick="abrirUrl('https://sec.tjmt.jus.br/')">
+            Emitir — TJMT SEC
           </button>
         </div>
       </div>
